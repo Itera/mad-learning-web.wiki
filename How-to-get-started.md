@@ -36,3 +36,15 @@ Run the following command to start a local instance of the application in develo
 ### Deploy application
 
 TBD
+
+### Development environment
+
+#### Editor
+
+We recommend [Visual Studio Code](https://code.visualstudio.com/) text editor for working with frontend applications, but any text editor or IDE with sufficient language works.
+
+Relevant plugins when using Visual Studio Code is:
+
+* [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+* [vscode-styled-components](https://marketplace.visualstudio.com/items?itemName=jpoissonnier.vscode-styled-components)
