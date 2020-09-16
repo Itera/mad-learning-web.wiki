@@ -41,7 +41,7 @@ TBD
 
 #### Editor
 
-We recommend [Visual Studio Code](https://code.visualstudio.com/) text editor for working with frontend applications, but any text editor or IDE with sufficient language works.
+We recommend using the [Visual Studio Code](https://code.visualstudio.com/) text editor for working with frontend applications, but any text editor or IDE with sufficient language works.
 
 Relevant plugins when using Visual Studio Code is:
 
