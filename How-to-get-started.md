@@ -48,3 +48,4 @@ Relevant plugins when using Visual Studio Code is:
 * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 * [vscode-styled-components](https://marketplace.visualstudio.com/items?itemName=jpoissonnier.vscode-styled-components)
+* [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest)
