@@ -56,13 +56,13 @@ Relevant plugins when using Visual Studio Code is:
 These issues requires that the docker container is set up and the backend is running.
 
 ### Add WebclientID and TenantID
-In order for the development mode to work properly, there is a need to add new two files to */mad-learning-web/scripts*-folder for **bash** and **powershell** respectively. The IDs are valid until November 2021.--
+In order for the development mode to work properly, there is a need to add new two files to */mad-learning-web/scripts*-folder for **bash** and **powershell** respectively. The IDs are valid until November 2021.
 **Fix:** Add these files to /mad-learning-web/scripts
 
 ### User not logged in
-This issue might come up if it is the first time you run the project locally.--
+This issue might come up if it is the first time you run the project locally.
 **Fix:** Restart your computer
 
 ### Invalid certificates
-There might be a possibility that your web browser deems your certificates invalid.--
+There might be a possibility that your web browser deems your certificates invalid.
 **Fix:** [Enable "allow insecure host"](https://stackoverflow.com/a/53985755) in Google Chrome will alleviate this issue. 
