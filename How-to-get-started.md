@@ -62,7 +62,7 @@ In order for the development mode to work properly, there is a need to add new t
 ### User not logged in
 This issue might come up if it is the first time you run the project locally.
 > Failed to load resource: net::
-> ERR_CONNECTION_REFUSED
+> ERR_CONNECTION_REFUSED\
 **Fix:** Restart your computer
 
 ### Invalid certificates
